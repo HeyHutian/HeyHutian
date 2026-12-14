@@ -1,7 +1,7 @@
 <p align="center"><strong>English</strong> · <a href="https://github.com/xuanda0201/xuanda0201/blob/main/README.zh-CN.md">简体中文</a></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xuanda0201/xuanda0201/main/assets/hutian-lakeside.jpg" alt="Hutian 胡恬 waits by the lake, tea in hand, for the sparrow on her sleeve to wake up." width="100%" />
+  <img src="https://raw.githubusercontent.com/xuanda0201/xuanda0201/main/assets/hutian-lakeside.webp" alt="Hutian 胡恬 waits by the lake, tea in hand, for the sparrow on her sleeve to wake up." width="100%" />
 </p>
 
 ### Hi, I’m Hutian 👋
