@@ -1,7 +1,7 @@
 <p align="center"><a href="https://github.com/xuanda0201">English</a> · <strong>简体中文</strong></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/xuanda0201/xuanda0201/main/assets/hutian-sketchbook.jpg" alt="胡恬 Hutian 看着画稿里的一座小石桥从纸上立了起来。" width="100%" />
+  <img src="https://raw.githubusercontent.com/xuanda0201/xuanda0201/main/assets/hutian-lakeside.jpg" alt="胡恬 Hutian 在湖边端着茶，等落在袖上的小麻雀睡醒。" width="100%" />
 </p>
 
 ### 你好，我是胡恬 👋
